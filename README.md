@@ -1,2 +1,2 @@
-# openphone-web
-Website about OpenPhone Project
+# OpenPhone
+Something is coming
